@@ -1,6 +1,6 @@
 cask "winch" do
-  version "1.0.0"
-  sha256 "cb5c9650374686af6e223097baec71ee5ffa56419c0a1111f5cc99a6e8f4af69"
+  version "1.0.1"
+  sha256 "b0e8ab77f099dc3a9b3b9251277ac1da0e8c217bdfeb3c01d8cc84b31ee68078"
 
   url "https://dl.getwinch.app/releases/Winch-#{version}.dmg"
   name "Winch"
